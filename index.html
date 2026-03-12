@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+    <title>BgTraining Refri</title>
+   
+</head>
+    
+<body>
+    <header class="main-header">
+        <div class="logo">Bg Training </div>
+        <nav class="nav-buttons">
+            <button class="btn" id="inicio">Inicio</button>
+            <button class="btn" id="sobre">Sobre</button>
+            <button class="btn" id="contato">Contato</button>
+
+        </nav>
+    </header>
+    <main>
+        <div class="item active" style="--background: #EA3D41">
+            <div class="title">Morango</div>
+            <img src="./img/Morango-refrigerante-foregroundBlur.png" class="fruit">
+            <img src="./img/Morango-refrigerante.png" class="refri">
+        </div>
+
+        <div class="item" style="--background: #2D5643">
+            <div class="title">Abacate</div>
+            <img src="./img/Abacate-refrigerante-foregroundBlur.png" class="fruit">
+            <img src="./img/Abacate-refrigerante.png" class="refri">
+        </div>
+
+        <div class="item" style="--background: #E7A043">
+            <div class="title">Laranja</div>
+            <img src="./img/Laranja-refrigerante-foregroundBlur.png" class="fruit">
+            <img src="./img/Laranja-refrigerante.png" class="refri">
+        </div>
+
+        <div class="arrow">
+            <button id="prev"> < </button>
+            <button id="next"> > </button>
+        </div>
+    </main>
+
+    <!-- Modal Card Inicio -->
+    <div id="cardModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="card">
+            <button class="close-btn" id="closeCard">&times;</button>
+            <h2>BG Training Refri</h2>
+            <p>Bem-vindo ao nosso catálogo de refrigerantes frutas! Explore diferentes sabores clicando nas setas de navegação.</p>
+            <div class="card-features">
+                <div class="feature">
+                    <h3> Sabores</h3>
+                    <p>Descubra nossos sabores únicos e refrescantes</p>
+                </div>
+                <div class="feature">
+                    <h3>Navegue</h3>
+                    <p>Use as setas para explorar todos os produtos</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Card Sobre -->
+    <div id="sobreModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="card">
+            <button class="close-btn" id="closeSobre">&times;</button>
+            <h2>Sobre Este Projeto</h2>
+            <p><strong>Desenvolvedor:</strong> Luciano Borges</p>
+            <p>Este projeto foi desenvolvido como parte de um <strong>treino utilizando Inteligência Artificial</strong> enquanto estou aprendendo <strong>JavaScript</strong>.</p>
+            <div class="card-features">
+                <div class="feature">
+                    <h3>🤖 I.A</h3>
+                    <p>Utilizando assistência de IA para acelerar o aprendizado</p>
+                </div>
+                <div class="feature">
+                    <h3> JavaScript</h3>
+                    <p>Aprendendo e dominando linguagem JavaScript</p>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #999; font-size: 14px;">BG Training Refri © 2026</p>
+        </div>
+    </div>
+    
+</body>
+<script src="./scripts.js"></script>
+</html>
